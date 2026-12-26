@@ -18,6 +18,10 @@ there and how much of it*, as JSON the rest of a recycling workflow can use.
 
 ---
 
+> **Hardware status, 26 December 2026:** the load cell reads again and both gates
+> move. Fault reports further down and in `docs/failure-modes.md` describe the rig
+> as it was when they were recorded.
+
 ## What it does
 
 ```
